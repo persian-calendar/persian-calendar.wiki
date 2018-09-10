@@ -1,0 +1,1 @@
+Welcome to the Android Persian Calendar wiki! We will try put things not suit to other places here. Stay tuned :)
