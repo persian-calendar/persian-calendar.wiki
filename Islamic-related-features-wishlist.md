@@ -1,4 +1,4 @@
-Below is written by @pupyc, I put it here so we will not lose it,
+Below is written by @pupyc, I put it here so to not lose it,
 
 Some of the features other apps have but Persian Calendar does not have (just so you know, we don't need to implement all):
 
