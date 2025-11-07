@@ -1,4 +1,4 @@
-Below is written by a friend and I put it here so to not lose it. I am not going to do all these to be honest as this app is not made for as Islamic proposes (and some of our users are secular) but will try to accept contributions at least :)
+Below is written by a friend and I put it here so to not lose it. I am not going to do all these to be honest as this app is not made for as Islamic purposes (and some of our users are secular) but will try to accept contributions at least :)
 
 Some of the features other apps have but Persian Calendar does not have (just so you know, we don't need to implement all):
 
